@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Emploi du Temps</title>
+</head>
+
+<body>
+
+<table border="1">
+
+<tr>
+<th></th>
+<th>9h à 10h30</th>
+<th>10h30 à 12h</th>
+<th>12h15 à 13h45</th>
+<th>13h45 à 15h15</th>
+<th>15h30 à 17h</th>
+<th>17h à 18h30</th>
+</tr>
+
+<tr>
+<td>Lundi</td>
+<td>
+Programmation Python 2<br>
+<a href="message_prof.html">Prof M. Laraqui</a><br>
+Cours - Amphi A
+</td>
+
+<td>
+Algorithmes et Programmation C 2<br>
+<a href="message_prof.html">Prof H. Oudani</a><br>
+Cours - Amphi A
+</td>
+
+<td></td>
+
+<td>
+Algorithmes et Programmation C 2<br>
+Td/Tp Grp1 - Salle P2
+</td>
+
+<td>
+Programmation Python 2<br>
+Td/Tp Grp3 - Salle P2
+</td>
+
+<td>
+Programmation Python 2<br>
+Td/Tp Grp2 - Salle P2
+</td>
+
+</tr>
+
+<tr>
+<td>Mardi</td>
+
+<td>
+Programmation Python 2<br>
+Td/Tp Grp1 - Salle P2
+</td>
+
+<td></td>
+
+<td>
+Digital Skills & Intelligence Artificielle<br>
+Cours - Amphi A
+</td>
+
+<td>
+Digital Skills & Intelligence Artificielle<br>
+Td/Tp - Amphi A
+</td>
+
+<td></td>
+<td></td>
+
+</tr>
+
+<tr>
+<td>Mercredi</td>
+
+<td></td>
+<td></td>
+<td></td>
+
+<td>
+Algorithmes et Programmation C 2<br>
+Td/Tp Grp2 - Salle P2
+</td>
+
+<td>
+Algèbre 2<br>
+<a href="message_prof.html">Prof L. Boutaymou</a>
+</td>
+
+<td>
+Analyse 2<br>
+<a href="message_prof.html">Prof A. Hadiri</a>
+</td>
+
+</tr>
+
+<tr>
+<td>Jeudi</td>
+
+<td>
+Traitement du Signal<br>
+<a href="message_prof.html">Prof H. Lazzahri</a>
+</td>
+
+<td>
+Traitement du Signal<br>
+<a href="message_prof.html">Prof H. Lazzahri</a>
+</td>
+
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+
+</tr>
+
+<tr>
+<td>Vendredi</td>
+
+<td>
+Algèbre 2<br>
+<a href="message_prof.html">Prof L. Boutaymou</a>
+</td>
+
+<td>
+Analyse 2<br>
+<a href="message_prof.html">Prof A. Hadiri</a>
+</td>
+
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+
+</tr>
+
+<tr>
+<td>Samedi</td>
+
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+
+<td>
+Programmation Web 1<br>
+<a href="message_prof.html">Prof K. Omari</a>
+</td>
+
+<td>
+Td/Tp - Salle P2
+</td>
+
+</tr>
+
+</table>
+
+</body>
+</html>
